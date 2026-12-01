@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = []
 
 [project.optional-dependencies]
-gui = ["nicegui==4.0.0"]
+gui = ["nicegui[native]==4.0.0"]
 
 [project.scripts]
 carn = "carn.__main__:main"
