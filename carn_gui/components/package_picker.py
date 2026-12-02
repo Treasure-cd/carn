@@ -2,7 +2,7 @@ from collections.abc import Callable
 
 from nicegui import context, ui
 
-from desktop import data
+from carn_gui import data
 
 
 def open_picker(

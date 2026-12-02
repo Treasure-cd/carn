@@ -6,7 +6,7 @@ Track what's installed on your Linux machine, and why. Carn makes it easy to fin
 
 ## Requirements
 
-- Python 3.10 or newer (developed on 3.12).
+- Python 3.12 or newer (developed and tested on 3.12).
 - Linux only for now; Debian/Ubuntu is what's tested.
 - The GUI additionally needs the system GTK/WebKitGTK bindings (see [GUI](#gui)).
 
@@ -37,7 +37,7 @@ pipx install --system-site-packages "carn[gui] @ git+https://github.com/treasure
 
 If you already ran the CLI install above, add `--force` to replace it.
 
-`carn-gui` then opens the native desktop window with the Installed / Notes / Projects tabs. `carn-gui` and `python3 -m desktop.main` start the same app and share the database at `~/.local/share/carn/carn.db`. The `gui` extra pins `nicegui` to 4.0.0 and includes its `native` extra (pywebview).
+`carn-gui` then opens the native desktop window with the Installed / Notes / Projects tabs. `carn-gui` and `python3 -m carn_gui.main` start the same app and share the database at `~/.local/share/carn/carn.db`. The `gui` extra pins `nicegui` to 4.0.0 and includes its `native` extra (pywebview).
 
 ### Development
 
@@ -111,7 +111,7 @@ carn/
 ├── scanners/          # base.py, apt.py, snap.py, ...
 └── db/                # schema.py, store.py (writes), queries.py (reads)
 
-desktop/               # what carn-gui runs
+carn_gui/              # what carn-gui runs
 ├── main.py            # NiceGUI app and tabs
 ├── theme.py           # colors and global CSS
 ├── data.py            # GUI's bridge to the database

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,16 @@ name = "carn"
 version = "0.1.0"
 description = "Keep track of what's installed on your Linux machine, and why."
 readme = "README.md"
-requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Treasure Ani-Joseph" }]
+keywords = ["linux", "packages", "apt", "snap", "inventory"]
+classifiers = [
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: System :: Software Distribution",
+]
+requires-python = ">=3.12"
 dependencies = []
 
 [project.optional-dependencies]
@@ -15,7 +24,11 @@ gui = ["nicegui[native]==4.0.0"]
 
 [project.scripts]
 carn = "carn.__main__:main"
-carn-gui = "desktop.main:main"
+carn-gui = "carn_gui.main:main"
+
+[project.urls]
+Repository = "https://github.com/treasure-cd/carn"
+Issues = "https://github.com/treasure-cd/carn/issues"
 
 [tool.setuptools.packages.find]
-include = ["carn*", "desktop*"]
+include = ["carn*", "carn_gui*"]

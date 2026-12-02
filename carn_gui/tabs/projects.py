@@ -2,8 +2,8 @@ import sqlite3
 
 from nicegui import context, ui
 
-from desktop import data
-from desktop.components import package_picker
+from carn_gui import data
+from carn_gui.components import package_picker
 
 _state = {'selected': None}
 

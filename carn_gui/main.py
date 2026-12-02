@@ -1,6 +1,6 @@
 from nicegui import context, ui
-from desktop import theme
-from desktop.tabs import installed, notes, projects
+from carn_gui import theme
+from carn_gui.tabs import installed, notes, projects
 
 ui.add_head_html('''
     <style>

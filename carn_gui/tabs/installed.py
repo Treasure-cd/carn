@@ -1,5 +1,5 @@
 from nicegui import ui
-from desktop import data
+from carn_gui import data
 
 _state = {'search': '', 'source': '', 'show_all': False, 'status': ''}
 
